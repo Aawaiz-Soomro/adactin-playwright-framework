@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": ["statusCode", "data"],
+  "properties": {
+    "statusCode": { "type": "number" },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["_id", "username", "email"],
+        "properties": {
+          "_id": { "type": "string" },
+          "username": { "type": "string" },
+          "email": { "type": "string" }
+        }
+      }
+    }
+  }
+}

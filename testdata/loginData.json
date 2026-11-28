@@ -1,0 +1,10 @@
+{
+  "validUsers": [
+    { "username": "haristester01", "password": "haristester01", "ExpectedMsg": "Welcome to Adactin Group of Hotels" }
+  ],
+  "invalidUsers": [
+    { "case": "wrong password", "username": "haristester01", "password": "wrongPass123", "ExpectedError": "Invalid Login details" },
+    { "case": "wrong username", "username": "notARealUser999", "password": "haristester01", "ExpectedError": "Invalid Login details" }
+  ],
+  "emptyUsername": { "username": "", "password": "haristester01", "ExpectedError": "Enter Username" }
+}

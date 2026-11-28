@@ -1,0 +1,11 @@
+{
+  "selectHotelError": "Please Select a Hotel",
+  "bookTitle": "Book A Hotel",
+  "emptyFormErrors": {
+    "firstName": "Please Enter your First Name",
+    "lastName": "Please Enter you Last Name",
+    "address": "Please Enter your Address"
+  },
+  "changePasswordTitle": "Change Password",
+  "logoutMessage": "You have successfully logged out"
+}

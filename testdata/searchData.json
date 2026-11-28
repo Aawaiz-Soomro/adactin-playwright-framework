@@ -1,0 +1,5 @@
+{
+  "validSearch": { "location": "Sydney", "rooms": "1", "checkIn": "20/12/2026", "checkOut": "22/12/2026", "adults": "1", "ExpectedTitle": "Select Hotel" },
+  "noLocation": { "location": "", "rooms": "1", "checkIn": "20/12/2026", "checkOut": "22/12/2026", "adults": "1", "ExpectedError": "Please Select a Location" },
+  "wrongDates": { "location": "Sydney", "rooms": "1", "checkIn": "22/12/2026", "checkOut": "20/12/2026", "adults": "1", "ExpectedError": "Check-Out Date shall be after than Check-In Date" }
+}

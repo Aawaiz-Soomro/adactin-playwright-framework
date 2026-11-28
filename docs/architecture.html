@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Framework Architecture</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 0; padding: 24px; background: #fff; width: 1100px; color: #1f2937; }
+  h1 { text-align: center; font-size: 24px; margin: 0 0 18px; }
+  .row { display: flex; gap: 14px; justify-content: center; margin: 0 0 8px; }
+  .box { border: 2px solid; border-radius: 10px; padding: 10px 14px; text-align: center; font-size: 14px; flex: 1; }
+  .box b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .arrow { text-align: center; font-size: 22px; color: #6b7280; margin: 2px 0 6px; }
+  .ci { border-color: #7c3aed; background: #f5f3ff; }
+  .tests { border-color: #2563eb; background: #eff6ff; }
+  .hooks { border-color: #0891b2; background: #ecfeff; }
+  .pom { border-color: #16a34a; background: #f0fdf4; }
+  .data { border-color: #ca8a04; background: #fefce8; }
+  .util { border-color: #db2777; background: #fdf2f8; }
+  .aut { border-color: #475569; background: #f8fafc; }
+  .rep { border-color: #ea580c; background: #fff7ed; }
+  small { color: #4b5563; }
+</style></head><body>
+<h1>Playwright (JavaScript) Automation Framework – Architecture</h1>
+
+<div class="row">
+  <div class="box ci"><b>GitHub</b><small>source code repository</small></div>
+  <div class="box ci"><b>Jenkins Pipeline (Jenkinsfile)</b><small>Checkout → Build Image → Run Tests → Copy Results → Allure → Publish</small></div>
+  <div class="box ci"><b>Docker Container</b><small>mcr.microsoft.com/playwright image runs <code>npx playwright test</code></small></div>
+</div>
+<div class="arrow">▼</div>
+
+<div class="row">
+  <div class="box tests"><b>Test Suites / Test Cases (tests/)</b>
+    <small>ui/login · searchHotel · selectHotel · bookHotel · navigation &nbsp;|&nbsp; api/users.api — 20 test cases, test.describe + test.step + expect</small></div>
+  <div class="box data" style="flex:0.6"><b>Test Data (testdata/*.json)</b>
+    <small>loginData · searchData · bookingData · apiData · userSchema</small></div>
+</div>
+<div class="arrow">▼</div>
+
+<div class="row">
+  <div class="box hooks"><b>Hooks (fixtures/testSetup.js)</b>
+    <small>auto fixture: open URL before each test · afterEach: final + failure screenshot · beforeEach (login) · beforeAll/afterAll (API context)</small></div>
+</div>
+<div class="arrow">▼</div>
+
+<div class="row">
+  <div class="box pom"><b>Page Objects (pages/)</b>
+    <small>BasePage (navigate, logout, alerts) ← LoginPage · SearchHotelPage · SelectHotelPage · BookHotelPage · ChangePasswordPage</small></div>
+  <div class="box util" style="flex:0.8"><b>Utilities (utilities/)</b>
+    <small>screenshot.js · waits.js · logger.js · apiHelper.js (schema + response time)</small></div>
+</div>
+<div class="arrow">▼</div>
+
+<div class="row">
+  <div class="box aut"><b>Playwright Browser (Chromium)</b><small>page: goto, fill, click, select</small></div>
+  <div class="box aut"><b>Playwright APIRequestContext</b><small>request: GET, POST, PATCH, PUT, DELETE</small></div>
+</div>
+<div class="row">
+  <div class="box aut"><b>Adactin Hotel App</b><small>adactinhotelapp.com</small></div>
+  <div class="box aut"><b>Users REST API</b><small>api-testing-postman.vercel.app</small></div>
+</div>
+<div class="arrow">▼</div>
+
+<div class="row">
+  <div class="box rep"><b>Reporting (playwright.config.js)</b>
+    <small>Allure report (summary, pass/fail, steps, screenshots, time, logs) · Playwright HTML report · list (console)</small></div>
+</div>
+</body></html>

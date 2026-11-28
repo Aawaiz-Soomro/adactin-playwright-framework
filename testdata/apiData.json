@@ -1,0 +1,19 @@
+{
+  "baseURL": "https://api-testing-postman.vercel.app/api/v1/",
+  "maxResponseTimeMs": 20000,
+  "endpoints": {
+    "allUsers": "users/all-users",
+    "userByName": "users/user/",
+    "register": "users/register",
+    "login": "users/login",
+    "updateAccount": "users/update-account",
+    "replaceAccount": "users/replace-account",
+    "deleteAccount": "users/delete-account"
+  },
+  "existingUsername": "haristester",
+  "invalidUsername": "no_such_user_xyz_12345",
+  "newUser": { "fullname": "ST Project User", "password": "Password123!" },
+  "patchData": { "fullname": "Patched Name" },
+  "putData": { "fullname": "Replaced User" },
+  "expected": { "ok": 200, "created": 201 }
+}

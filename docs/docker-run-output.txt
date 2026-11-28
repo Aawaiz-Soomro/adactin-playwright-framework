@@ -1,0 +1,91 @@
+
+Running 20 tests using 2 workers
+
+[2026-11-27T23:53:34.599Z] START: TC10 - Book Now with empty form shows validation errors
+[2026-11-27T23:53:34.599Z] Navigate to https://adactinhotelapp.com/
+  ✘   1 [chromium] › tests/api/users.api.spec.js:12:3 › API - Read users (GET) › TC13 - GET all users: status, headers, time, schema (587ms)
+[2026-11-27T23:53:40.645Z] END: TC10 - Book Now with empty form shows validation errors
+  ✓   2 [chromium] › tests/ui/bookHotel.spec.js:12:3 › Book Hotel › TC10 - Book Now with empty form shows validation errors (6.2s)
+[2026-11-27T23:53:40.783Z] START: TC01 - Login with valid user haristester01
+[2026-11-27T23:53:40.783Z] Navigate to https://adactinhotelapp.com/
+GET users/all-users -> 200 in 7567 ms
+  ✓   3 [chromium] › tests/api/users.api.spec.js:12:3 › API - Read users (GET) › TC13 - GET all users: status, headers, time, schema (retry #1) (7.6s)
+[2026-11-27T23:53:43.319Z] END: TC01 - Login with valid user haristester01
+  ✓   4 [chromium] › tests/ui/login.spec.js:10:5 › Login › TC01 - Login with valid user haristester01 (2.7s)
+[2026-11-27T23:53:43.445Z] START: TC02 - Login fails with wrong password
+[2026-11-27T23:53:43.445Z] Navigate to https://adactinhotelapp.com/
+  ✓   5 [chromium] › tests/api/users.api.spec.js:24:3 › API - Read users (GET) › TC14 - GET user by username (637ms)
+  ✓   7 [chromium] › tests/api/users.api.spec.js:31:3 › API - Read users (GET) › TC15 - GET unknown user returns no data (581ms)
+  ✓   8 [chromium] › tests/api/users.api.spec.js:59:3 › API - User lifecycle (POST, PATCH, PUT, DELETE) › TC16 - POST register a new user (1.1s)
+[2026-11-27T23:53:45.387Z] END: TC02 - Login fails with wrong password
+  ✓   6 [chromium] › tests/ui/login.spec.js:22:5 › Login › TC02 - Login fails with wrong password (2.1s)
+[2026-11-27T23:53:45.509Z] START: TC03 - Login fails with wrong username
+[2026-11-27T23:53:45.509Z] Navigate to https://adactinhotelapp.com/
+  ✓   9 [chromium] › tests/api/users.api.spec.js:66:3 › API - User lifecycle (POST, PATCH, PUT, DELETE) › TC17 - POST login with the new user (1.1s)
+  ✓  11 [chromium] › tests/api/users.api.spec.js:73:3 › API - User lifecycle (POST, PATCH, PUT, DELETE) › TC18 - PATCH update account (partial update) (660ms)
+  ✓  12 [chromium] › tests/api/users.api.spec.js:82:3 › API - User lifecycle (POST, PATCH, PUT, DELETE) › TC19 - PUT replace account (full update) (668ms)
+[2026-11-27T23:53:47.872Z] END: TC03 - Login fails with wrong username
+  ✓  10 [chromium] › tests/ui/login.spec.js:22:5 › Login › TC03 - Login fails with wrong username (2.5s)
+[2026-11-27T23:53:48.018Z] START: TC04 - Login with empty username shows validation
+[2026-11-27T23:53:48.018Z] Navigate to https://adactinhotelapp.com/
+  ✓  13 [chromium] › tests/api/users.api.spec.js:91:3 › API - User lifecycle (POST, PATCH, PUT, DELETE) › TC20 - DELETE the account (648ms)
+[2026-11-27T23:53:48.676Z] START: TC11 - Open Change Password page from menu
+[2026-11-27T23:53:48.677Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:49.400Z] END: TC04 - Login with empty username shows validation
+  ✓  14 [chromium] › tests/ui/login.spec.js:32:3 › Login › TC04 - Login with empty username shows validation (1.5s)
+[2026-11-27T23:53:49.530Z] START: TC05 - Search hotel with valid data
+[2026-11-27T23:53:49.530Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:51.247Z] Open Change Password page
+[2026-11-27T23:53:52.101Z] END: TC11 - Open Change Password page from menu
+  ✓  15 [chromium] › tests/ui/navigation.spec.js:15:3 › Navigation and Logout › TC11 - Open Change Password page from menu (3.6s)
+[2026-11-27T23:53:52.277Z] START: TC12 - Logout from the application
+[2026-11-27T23:53:52.277Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:53.184Z] END: TC05 - Search hotel with valid data
+  ✓  16 [chromium] › tests/ui/searchHotel.spec.js:15:3 › Search Hotel › TC05 - Search hotel with valid data (3.8s)
+[2026-11-27T23:53:53.347Z] START: TC06 - Search without location shows error
+[2026-11-27T23:53:53.347Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:55.010Z] Logout
+[2026-11-27T23:53:55.543Z] END: TC12 - Logout from the application
+  ✓  17 [chromium] › tests/ui/navigation.spec.js:23:3 › Navigation and Logout › TC12 - Logout from the application (3.4s)
+[2026-11-27T23:53:55.752Z] START: TC08 - Continue without selecting a hotel shows error
+[2026-11-27T23:53:55.752Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:55.892Z] END: TC06 - Search without location shows error
+  ✓  18 [chromium] › tests/ui/searchHotel.spec.js:22:3 › Search Hotel › TC06 - Search without location shows error (2.7s)
+[2026-11-27T23:53:56.024Z] START: TC07 - Check-out date before check-in shows error
+[2026-11-27T23:53:56.024Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:53:58.740Z] END: TC07 - Check-out date before check-in shows error
+  ✓  20 [chromium] › tests/ui/searchHotel.spec.js:28:3 › Search Hotel › TC07 - Check-out date before check-in shows error (2.8s)
+[2026-11-27T23:53:59.510Z] END: TC08 - Continue without selecting a hotel shows error
+  ✓  19 [chromium] › tests/ui/selectHotel.spec.js:18:3 › Select Hotel › TC08 - Continue without selecting a hotel shows error (3.9s)
+[2026-11-27T23:53:59.708Z] START: TC09 - Select a hotel and continue to Book Hotel page
+[2026-11-27T23:53:59.708Z] Navigate to https://adactinhotelapp.com/
+[2026-11-27T23:54:04.131Z] END: TC09 - Select a hotel and continue to Book Hotel page
+  ✓  21 [chromium] › tests/ui/selectHotel.spec.js:24:3 › Select Hotel › TC09 - Select a hotel and continue to Book Hotel page (4.6s)
+
+
+  1) [chromium] › tests/api/users.api.spec.js:12:3 › API - Read users (GET) › TC13 - GET all users: status, headers, time, schema 
+
+    SyntaxError: Unexpected token 'A', "A server e"... is not valid JSON
+
+      12 |   test('TC13 - GET all users: status, headers, time, schema', async ({ request }) => {
+      13 |     const { response, time } = await timedRequest(() => request.get(ep.allUsers));
+    > 14 |     const body = await response.json();
+         |                  ^
+      15 |     console.log(`GET ${ep.allUsers} -> ${response.status()} in ${time} ms`);
+      16 |
+      17 |     expect(response.status()).toBe(apiData.expected.ok);                    // status code
+        at /app/tests/api/users.api.spec.js:14:18
+
+    Error Context: test-results/api-users.api-API---Read-u-62548--status-headers-time-schema-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/api-users.api-API---Read-u-62548--status-headers-time-schema-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/api-users.api-API---Read-u-62548--status-headers-time-schema-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 flaky
+    [chromium] › tests/api/users.api.spec.js:12:3 › API - Read users (GET) › TC13 - GET all users: status, headers, time, schema 
+  19 passed (30.9s)
